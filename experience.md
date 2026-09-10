@@ -7,7 +7,7 @@ title: Experience
 ### Software Engineer
 ###### 2023.12 - 2026.07
 
-- Maintained a global Shop Floor Control System (Java, Spring, Oracle) to improve efficiency and traceability across **10+ sites**
+- Developed and maintained a global Shop Floor Control System (Java, Spring, Oracle) to improve efficiency and traceability across **10+ sites**
 - Designed and implemented **New Product Introduction (NPI)** workflows to streamline onboarding for new repair lines
 - Audited SQL queries and refactored legacy logic for dynamic, parameter-driven workflows with 100% backward compatibility
 - Engineered backend APIs for **Third-Party Logistics (3PL) integrations**, handling multi-type requests and database transactions
@@ -30,8 +30,8 @@ title: Experience
 ###### 2021.11 - 2022.08
 
 - Conducted **AI-based research** in collaboration with the enterprise to **predict immediate product quality**
-- Preprocessed data and trained a machine learning model with **Python and PyTorch**
-- Analyzed results and interpreted model using XAI techniques(SHAP), providing actionable insights to workers
+- Preprocessed data and trained a machine learning model (LSTM) with **Python and PyTorch**
+- Analyzed results and interpreted model using XAI techniques (SHAP), providing actionable insights to workers
 - Maintained [GitHub](https://github.com/YiChingLLin/Dinkle) repository for code and data sharing, ensuring code reproducibility and documentation with the team
 
 ---
