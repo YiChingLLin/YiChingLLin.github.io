@@ -11,7 +11,7 @@ A fault-tolerant, low-latency **distributed stream processing framework** built 
 ### CareerPath
 <!-- ###### [GitHub](https://github.com/cs411-alawini/fa26-cs411-team045-TeamTaiwan) -->
 
-A Job-Oriented Skill Gap Analysis and UIUC Course Recommendation Platform, built with **React, FastAPI, MySQL, and LLM**. Responsible for data preprocessing, full CRUD operations, and advanced database features.
+A Job-Oriented Skill Gap Analysis and UIUC Course Recommendation Platform, built with **FastAPI, React, MySQL, and LLM**. Responsible for data preprocessing, full CRUD operations, and advanced database features.
 
 ### Android Weather App with LLM Theme Customization
 ###### [GitHub](https://github.com/PranavPremchand33/cs427-team304)
