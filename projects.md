@@ -2,6 +2,21 @@
 layout: page
 title: Projects
 ---
+**2026**
+### RainStorm
+<!-- ###### [GitHub](https://github.com/illinois-cs-coursework/fa26_cs425_.group-mp_.team-75) -->
+
+A fault-tolerant, low-latency distributed stream processing framework built from scratch in Java, supporting multi-stage transformations, stateful recovery, and runtime autoscaling.
+
+### CareerPath
+<!-- ###### [GitHub](https://github.com/cs411-alawini/fa26-cs411-team045-TeamTaiwan) -->
+
+A Job-Oriented Skill Gap Analysis and UIUC Course Recommendation Platform with LLM, built with React, FastAPI, and MySQL. Responsible for data preprocessing, full CRUD operations, and advanced database features.
+
+### Android Weather App with LLM Theme Customization
+###### [GitHub](https://github.com/PranavPremchand33/cs427-team304)
+
+An Android weather tracking application featuring multi-user account management, dynamic LLM-generated UI themes, and interactive location services. Responsible for Authentication, Quality Assurance via JaCoCo, and refactoring UI & Component Architecture.
 
 **2022**
 ### Translator LINE Bot 

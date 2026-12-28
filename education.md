@@ -5,7 +5,7 @@ title: Education
 
 ## University of Illinois Urbana-Champaign
 ### Master of Computer Science
-###### 2026.08 - 2027.12 (Expected)
+###### 2026.08 - 2027.12 (Expected) , GPA 3.75/4.00
 
 - Courses taken
     - Distributed Systems, Software Engineering I, Database Systems
